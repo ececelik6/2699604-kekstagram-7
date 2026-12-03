@@ -669,6 +669,11 @@ main {
   border: none;
 }
 
+.img-upload__field-error {
+  margin-top: 5px;
+  color: #ff8282;
+}
+
 .text__hashtags {
   width: 450px;
 
